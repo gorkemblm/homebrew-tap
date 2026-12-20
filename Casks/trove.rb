@@ -1,6 +1,6 @@
 cask "trove" do
-  version "0.1.0"
-  sha256 "73172c131eb152dd470ff24398e0334af2168de7c82c6cbf95aa22582abc998b"
+  version "0.1.1"
+  sha256 "ea2ab163edb2e871964b6bc1076565e36ba80e576d71684d995dac2bf9c09eef"
 
   url "https://github.com/gorkemblm/trove/releases/download/v#{version}/Trove-#{version}.dmg"
   name "Trove"
